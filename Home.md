@@ -4,9 +4,9 @@ This wiki gives a quick overview of how the project is structured and how the da
 
 ## Pages
 
-- [Setup and Running](./Setup-and-Running.md)
-- [Data Flow and Sync](./Data-Flow-and-Sync.md)
-- [Deployment Notes](./Deployment-Notes.md)
+- [Setup and Running](Setup-and-Running)
+- [Data Flow and Sync](Data-Flow-and-Sync)
+- [Deployment Notes](Deployment-Notes)
 
 ## Project Summary
 
@@ -23,4 +23,3 @@ The project is a sports dashboard built with:
 - The backend stores normalized event data in PostgreSQL.
 - Football data is synced in a rolling date window.
 - F1 race results are cached separately to reduce repeated API calls.
-
