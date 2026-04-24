@@ -7,6 +7,7 @@ This wiki gives a quick overview of how the project is structured and how the da
 - [Setup and Running](Setup-and-Running)
 - [Data Flow and Sync](Data-Flow-and-Sync)
 - [Deployment Notes](Deployment-Notes)
+- [User Guide](User-Guide)
 
 ## Project Summary
 
