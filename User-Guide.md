@@ -49,7 +49,7 @@ The user can:
 - see today's races
 - view earlier and upcoming races
 - open the race details page
-<img width="2099" height="1364" alt="Screenshot_20260427_082903" src="https://github.com/user-attachments/assets/7ea7d7b8-c355-4f31-bba0-bb424d9675c9" />
+<img width="1200" height="600" alt="Screenshot_20260427_082903" src="https://github.com/user-attachments/assets/7ea7d7b8-c355-4f31-bba0-bb424d9675c9" />
 
 ### Search
 <img width="1200" height="600" alt="Screenshot_20260427_082940" src="https://github.com/user-attachments/assets/b8b927bd-4360-4242-ae8d-eb35711c9a3b" />
