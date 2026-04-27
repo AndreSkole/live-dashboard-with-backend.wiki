@@ -16,7 +16,7 @@ The goal is to make sports data easy to read from one place.
 ## Main Pages
 
 ### Home
-<img width="2004" height="1349" alt="Screenshot_20260427_082746" src="https://github.com/user-attachments/assets/cbcae107-bf68-4615-bf49-33aa7fb75fe5" />
+<img width="1200" height="600" alt="Screenshot_20260427_082746" src="https://github.com/user-attachments/assets/cbcae107-bf68-4615-bf49-33aa7fb75fe5" />
 
 The home page gives a combined overview of football and Formula 1.
 
