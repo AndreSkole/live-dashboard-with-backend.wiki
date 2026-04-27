@@ -16,6 +16,7 @@ The goal is to make sports data easy to read from one place.
 ## Main Pages
 
 ### Home
+<img width="2004" height="1349" alt="Screenshot_20260427_082746" src="https://github.com/user-attachments/assets/cbcae107-bf68-4615-bf49-33aa7fb75fe5" />
 
 The home page gives a combined overview of football and Formula 1.
 
@@ -38,6 +39,7 @@ The user can:
 - open the match details page
 
 ### Formula 1
+<img width="2116" height="1356" alt="Screenshot_20260427_082820" src="https://github.com/user-attachments/assets/5e9fa2a7-65bc-42fd-a5bc-1a5c8cda52b5" />
 
 The Formula 1 page focuses only on F1 races.
 
@@ -47,8 +49,10 @@ The user can:
 - see today's races
 - view earlier and upcoming races
 - open the race details page
+<img width="2099" height="1364" alt="Screenshot_20260427_082903" src="https://github.com/user-attachments/assets/7ea7d7b8-c355-4f31-bba0-bb424d9675c9" />
 
 ### Search
+<img width="2099" height="1364" alt="Screenshot_20260427_082940" src="https://github.com/user-attachments/assets/b8b927bd-4360-4242-ae8d-eb35711c9a3b" />
 
 The search page lets the user search across all supported sports.
 
